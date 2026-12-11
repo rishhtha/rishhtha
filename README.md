@@ -63,16 +63,7 @@
 
 ---
 
-<h2 align="center">GitHub Statistics</h2>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rishhtha&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishhtha&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=rishhtha&theme=tokyonight&hide_border=true" />
-</p>
 
 ---
 
