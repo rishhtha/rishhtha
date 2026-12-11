@@ -6,11 +6,6 @@
 </div>
 
 <!-- HEADER -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=Hi%20There,%20I'm%20Rishitha!&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Engineering%20%7C%20AI%20%7C%20Cybersecurity&descAlignY=55&descSize=15" width="100%" />
-
-</div>
 
 <h2 align="center">About Me</h2>
 
