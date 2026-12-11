@@ -1,4 +1,10 @@
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6EC4,50:7873F5,100:4ADE80&height=220&section=header&text=Hey,%20I'm%20Rishitha!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Cybersecurity&descAlignY=58&descSize=16" width="100%" />
+
+</div>
+
 <!-- HEADER -->
 <div align="center">
 
