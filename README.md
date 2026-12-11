@@ -29,7 +29,7 @@
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/RAG-6C47FF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Machine%20Learning-007ACC?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-EC6B23?style=for-the-badge" />
 </p>
 
 ---
