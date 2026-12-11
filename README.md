@@ -59,7 +59,7 @@
 - 🏅 Google Student Ambassador 2026
 - 🏆 HackVyuha – Top 3.6% Finalist
 - 🏆 HackSky – Top 6% Finalist
-- 📄 Research paper accepted and presented at IDBA 2026.
+- 📄 Research paper accepted and presented at 6th International Conference on Data Science and Big Data Analytics
 
 ---
 
