@@ -34,23 +34,89 @@
 
 ---
 
-<h2 align="center">Featured Projects</h2>
+<h2 align="center">🚀 Featured Projects</h2>
 
-### 1. Intelligent Credit Card Fraud Detection
-- Developed a machine learning-based approach to identify fraudulent transactions.
-- Exploring LLM-based explanations and transaction investigation using RAG.
-- Working with Python, XGBoost, PostgreSQL and AI integration.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 2. IoT Intrusion Detection System
-- Built a multiclass intrusion detection model using the CICIoT2023 dataset.
-- Focused on identifying network attacks such as DDoS, DoS, Mirai and spoofing.
-- Used Python and XGBoost for classification.
+### 🔬 GTDE – Token Trade-offs in LLM Tool Selection
 
-### 3. Plant Disease Diagnosis using Deep Learning and RAG
-- Developed a hybrid system combining EfficientNet-B4 and Retrieval-Augmented Generation.
-- Integrated FAISS for knowledge retrieval and Gemini for contextual explanations.
+Research project investigating how tool-description length and granularity influence LLM tool-selection accuracy and token consumption.
+
+- Evaluates five levels of tool descriptions.
+- Studies accuracy, token usage and efficiency.
+- Python-based evaluation pipeline.
+
+**Tech:** Python, LLMs, Prompt Engineering
+
+
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Agentic AI Data Agent
+
+An agentic AI system designed to interact with data, understand user queries and perform data-related tasks through an AI-driven workflow.
+
+- LangGraph-based agent orchestration.
+- LLM-powered query understanding.
+- Structured data processing and responses.
+- Tool-based workflow execution.
+
+**Tech:** Python, LangGraph, FastAPI, LLMs
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 💳 Intelligent Credit Card Fraud Detection
+
+ML-based fraud detection system designed to identify suspicious transactions and provide understandable explanations.
+
+- XGBoost-based fraud prediction.
+- LLM-powered explanations using RAG.
+- PostgreSQL for transaction retrieval.
+
+**Tech:** Python, XGBoost, RAG, PostgreSQL, LLMs
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ IoT Intrusion Detection System
+
+Machine learning-based intrusion detection using the CICIoT2023 dataset.
+
+- Multiclass attack classification.
+- Detects DDoS, DoS, Mirai and spoofing attacks.
+- XGBoost-based classification.
+
+**Tech:** Python, XGBoost, Machine Learning
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🌱 Plant Disease Diagnosis using Deep Learning and RAG
+
+Hybrid deep learning and retrieval-augmented system for plant disease diagnosis.
+
+- EfficientNet-B4 for disease classification.
+- FAISS-based knowledge retrieval.
+- Gemini-powered RAG explanations.
 - Achieved 96.4% accuracy.
-- Accepted and presented at IDBA 2026.
+
+**Tech:** Python, Deep Learning, EfficientNet, FAISS, Gemini
+
+**Research:** Presented at IDBA 2026.
+
+</td>
+</tr>
+</table>
 
 ---
 
